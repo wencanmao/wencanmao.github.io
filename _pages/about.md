@@ -116,16 +116,18 @@ She received her D.Sc. from Aalto University, Finland, in 2023, and previously w
 
 
 # Submitted Papers
-## Conferences
+<!--- ## Conferences
 - Q. Zhou<sup>&#42;</sup>, **W. Mao**<sup>&#42;</sup>, et al., [EIA-SEC: Improved Actor-Critic Framework for Multi-UAV Collaborative Control in Smart Agriculture](https://arxiv.org/abs/2512.18596), arXiv preprint.
 - Q. Zhou<sup>&#42;</sup>, **W. Mao**<sup>&#42;</sup>, et al., [FM-EAC: Feature Model-Based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments](https://arxiv.org/abs/2512.15430), arXiv preprint.
 {: .pub-list .compact}
+--->
 
 ## Journals
 - Q. Xu, **W. Mao**, et al., Data-Driven Characterization and Insights of Network Metrics from a Systematic LLM-Agent Literature Mining, submitted to IEEE Transactions on Networking, 2026, <span class="status">under minor revision</span>.
 - J. Wang, Q. Zhou, **W. Mao**, et al., Energy Harvesting UAV-Enabled Mobile Edge Computing with Sustainable Wireless Power Transfer Scheme, submitted to IEEE Transactions on Sustainable Computing, 2026, <span class="status">under major revision</span>.
+- Q. Zhou, **W. Mao**, et al., EIA-SEC: Improved Actor-Critic Framework for Multi-UAV Collaborative Control in Smart Agriculture", submitted to the IEEE Internet of Things Journal, 2026.
 - Q. Zhou, **W. Mao**, et al., Sub-Task-Aware Deep Reinforcement Learning for Multi-Stage Autonomous Mobile Robots Path Planning, submitted to IEEE Transactions on Industrial Informatics, 2026.
-- Q. Zhou, **W. Mao**, et al., EI-PANDA: Elite Imitation Point Aggregation Network with Dual Architecture for Trajectory Planning for UAV-Assisted Agricultural Systems, submitted to IEEE Transactions on Communications, 2026.
+- Q. Zhou, **W. Mao**, et al., EI-PANDA: Elite Imitation Point Aggregation Network with Dual Architecture for Trajectory Planning for UAV-Assisted Agricultural Systems, submitted to IEEE Transactions on Cognitive Communications and Networking, 2026.
 - Q. Zhou, **W. Mao**, et al., Decoupling Where-to-Fly from When-to-Upload: Quality- and AoI-Aware UAV-Enabled Spatio-Temporal Crowdsourcing, submitted to IEEE Transactions on Cognitive Communications and Networking, 2026.
 - B. He, **W. Mao**, et al., Resource-Efficient Cell-Free MIMO ISAC: Joint Transmit Beamforming Design and Radar Receiving Base Station Selection, submitted to Science China Information Sciences, 2026.
 - B. Cho, **W. Mao**, et al., Latency-Aware Pinching-Antenna Sensing of a Moving Target: Prediction and Its Geometric Limit, submitted to IEEE Transactions on Communications, 2026.
